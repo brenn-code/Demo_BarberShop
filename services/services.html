@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antoine's Barbers | Services</title>
+ 
+  <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+		<section class="hero">
+		<nav class="nav">
+		  <div class="nav-container">
+			<div class="nav-logo">
+			  <a href=""><img src="../images/logo10.png" alt="Logo"></a>
+			</div>
+			<ul class="nav-links">
+				<li><a href="../index.html" target="home">Home</a></li>
+				<li><a href="services.html" target="services">Services</a></li>
+				<li><a href="../gallery/gallery.html" target="gallery">Gallery</a></li>
+				<li><a href="../about/about.html" target="about">About</a></li>
+			</ul>
+			<div class="nav-cta">
+			  <a href="#booking" class="book-btn">Book Appointment</a>
+			</div>
+		  </div>
+		</nav>
+
+		<div class="hero-container">
+		  <h1>Our Services</h1>
+		  <p>Book Below</p>
+		  <a href="#booking" class="cta-button">Book Appointment</a>
+		</div>
+		</section>
+   <section class="services">
+        <div class="services-container">
+            <div class="service-item">
+                <h2>#1</h2>
+                <p>Fades and Styling</p>
+                <h4>Special offer 15 euros</h4>
+            </div>
+            <div class="service-item">
+                <h2>#2</h2>
+                <p>Hot Towel Shave</p>
+                <h4>12 euros</h4>
+            </div>
+            <div class="service-item">
+                <h2>#3</h2>
+                <p>Hair Cuts and Beard Trim</p>
+                <h4>18 euros</h4>
+            </div>
+			<div class="service-item">
+                <h2>#4</h2>
+                <p>Hair Cuts and Styling</p>
+                <h4>Special Offer 15 euros</h4>
+            </div>
+        </div>
+    </section>
+	<section id="booking">
+		<h2>Book an Appointment</h2>
+	    <p>Complete the form</p>
+
+		<form id="bookingForm">
+
+			<label>Full Name</label>
+			<input type="text" id="name">
+
+			<span class="error" id="nameError"></span>
+
+			<label>Email</label>
+			<input type="text" id="email">
+
+			<span class="error" id="emailError"></span>
+
+			<label>Service</label>
+			<select id="service">
+			  <option value="">Select Service</option>
+			  <option>Haircut</option>
+			  <option>Skin Fade</option>
+			  <option>Beard Trim</option>
+			  <option>Hair & Beard</option>
+			</select>
+
+			<span class="error" id="serviceError"></span>
+
+			<label>Date</label>
+			<input type="date" id="date">
+
+			<label>Time</label>
+			<input type="time" id="time">
+
+			<button type="submit">Submit Booking</button>
+
+			<p id="successMsg"></p>
+
+		</form>
+</section>
+  <section class="site-footer">
+    <div class="footer-container">
+      <div class="footer-bottom">
+        <p>&copy; 2025 Antoine's Barbers. All Rights Reserved.</p>
+      </div>
+
+      <div class="footer-item">
+        <h3>Opening Hours</h3>
+        <ul>
+          <li>Mon-Fri: 8am-6:30pm</li>
+          <li>Sat: 10am-4:30pm</li>
+          <li>Sun: Closed</li>
+        </ul>
+      </div>
+
+      <div class="footer-item">
+        <h3>Contact</h3>
+        <ul>
+          <li>Email: JohnAntoine@email.com</li>
+          <li>123 HighStreet<br>Hill Avenue</li>
+          <li>087-12345</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <script src="../js/script.js"></script>
+</body>
+</html>
+
